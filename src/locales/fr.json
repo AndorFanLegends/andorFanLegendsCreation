@@ -50,6 +50,7 @@
     "cardName": "Nom de la Carte",
     "cardType": "Type de Carte",
     "type": {
+        "start": "Début du jeu (A1, en général)",
         "letter": "Lettre",
         "end": "Fin du jeu (N, en général)",
         "track": "Cartes de la Piste",
@@ -60,6 +61,7 @@
     "cardText": "Texte de Carte",
     "cardSuccessText": "Texte de Succès",
     "cardFailText": "Texte d'Echec",
+    "startCardSummary": "Cette Légende comprend {count} carte : {cards}. | Cette Légende comprend {count} cartes : {cards}.",
     
     "Facile": "Facile",
     "Moyenne": "Moyenne",
