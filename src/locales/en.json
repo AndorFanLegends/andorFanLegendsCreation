@@ -2,7 +2,7 @@
     "blankNew": "New Legend",
     "sampleLegend": "Sample Legend",
     "loadLegend": "Load",
-    "saveLegend":  "Save",
+    "saveLegend": "Save",
     "exportPdfFile": "Export to Pdf",
     "foldingCard": "Folding Cards",
     "duplexPrinting": "Duplex printing",
@@ -29,11 +29,13 @@
     "legendDownloadUrl": "Legend download url",
     "legendAdditionnalPdf": "Additional PDF content",
     "newCard": "New Card",
+    "theme": "Theme",
     "list": {
         "cardName": "Name",
         "cardAction": "Action"
     },
     "settings": {
+        "title": "Settings",
         "availableLanguages": "Available languages",
         "apply": "Apply",
         "cancel": "Cancel"
@@ -43,13 +45,53 @@
         "playerFormat": "1 (if for solo Hero); 2-4 (if legend for 2 to 4 Heros)"
     },
     "howto": {
-        "warning": "The Legends creator is in <b>BETA</b> version, and deserves to be tested for longer and by more people.<br><b>Save early and often.</b>"
+        "title": "How To",
+        "betaTitle": "Beta version",
+        "warning": "The Legends creator is in <b>BETA</b> version, and deserves to be tested for longer and by more people.<br><b>Save early and often.</b>",
+        "availableMarkdowns": "Available Markdowns",
+        "colUse": "Use",
+        "colMarkdown": "Markdown",
+        "colRendered": "Rendered Output",
+        "boldDesc": "Bold: To bold text, add two asterisks or underscores before and after a word or phrase.",
+        "italicDesc": "Italic: Emphasize text with single asterisks or underscores.",
+        "separatorDesc": "Separator",
+        "blockquoteDesc": "Blockquote",
+        "dicesDesc": "Dices",
+        "blackDicesDesc": "Black Dices",
+        "playersDesc": "Players",
+        "compositeExamples": "Some composite examples",
+        "diceChoices": "Dice choices",
+        "getFalcon": "Get the falcon",
+        "missions": "Missions",
+        "missionHeading": "Mission:",
+        "missionText": "Text for mission",
+        "submitLegendTitle": "How to request adding your legend to the Legends App",
+        "submitLegendIntro": "After creating or updating a Legend, save it in JSON format.",
+        "newLegendText": "For a new legend, create a new issue in",
+        "updateLegendText": "For an updated legend, create a new issue in",
+        "rememberLanguage": "Don't forget to add the legend <b>Language</b> in the description, and other necessary information.",
+        "attachJson": "Then attach the JSON file to the issue, and submit.",
+        "bugsTitle": "BUGS?",
+        "bugsText": "Create issues:",
+        "boldExample": "Put a **Gor** in case **39**",
+        "italicExample": "*Once upon a time, in andor*",
+        "diceChoiceExample": "> :D1: :D2: :D3: **falcon**\nGet the falcon",
+        "linkWord": "link",
+        "linkLabel": "Link:"
     },
+    "pdfPreview": {
+        "title": "PDF Preview",
+        "exportButton": "Export to PDF"
+    },
+    "confirmDeleteCard": "Do you really want to delete this card?",
+    "invalidJsonError": "Error loading file: Not a valid JSON",
+    "loadFileError": "Error loading file",
     "classicalTheme": "Classical",
     "frostTheme": "Eternal Frost",
     "cardName": "Name of the Card",
     "cardType": "Type of Card",
     "type": {
+        "start": "Start of game (usually A1)",
         "letter": "Letter",
         "end": "End of game (usually N)",
         "track": "Track Card",
@@ -57,10 +99,12 @@
         "custom": "Others"
     },
     "cardSubTitle": "Subtitle",
+    "cardSubTitlePlaceholder": "The card is revealed when",
     "cardText": "Card Text",
     "cardSuccessText": "Success Text",
     "cardFailText": "Fail Text",
-    
+    "startCardSummary": "This Legend includes {count} card: {cards}. | This Legend includes {count} cards: {cards}.",
+
     "Facile": "Easy",
     "Moyenne": "Medium",
     "Difficile": "Hard",
@@ -79,12 +123,12 @@
     "Le Dernier Espoir": "The Last Hope",
     "Froid Eternel": "Eternal Frost",
     "Boite Bonus": "Bonus Box",
-    "Lég. oubliées : Heures sombres" : "Dark Ages",
+    "Lég. oubliées : Heures sombres": "Dark Ages",
     "Lég. oubliées : Esprits Ancestraux": "Old Spirits",
     "Lég. de Gardétoile": "The Star Shield",
     "Nouveaux Héros": "New Heroes",
     "Héros Sombres": "Dark Heroes",
     "Héros Magiques": "Magical Heroes",
 
-    "howTo": "HowTo"
+    "howTo": "How to use"
 }

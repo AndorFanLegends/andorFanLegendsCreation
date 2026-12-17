@@ -2,7 +2,7 @@
     "blankNew": "Nouvelle Légende",
     "sampleLegend": "Légende Exemple",
     "loadLegend": "Charger",
-    "saveLegend":  "Enregistrer",
+    "saveLegend": "Enregistrer",
     "exportPdfFile": "Export vers Pdf",
     "foldingCard": "Cartes pliantes",
     "duplexPrinting": "Recto-Verso",
@@ -14,8 +14,8 @@
     "sagaName": "Nom de la Saga",
     "sagaNumber": "Numéro épisode",
     "tabs": {
-        "details": "Details",
-        "download": "Downloads",
+        "details": "Détails",
+        "download": "Téléchargements",
         "cards": "Cartes"
     },
     "officialLegend": "Légende Bonus Officielle",
@@ -29,27 +29,69 @@
     "legendDownloadUrl": "Url de téléchargement de la Légende",
     "legendAdditionnalPdf": "Contenu PDF additionnel",
     "newCard": "Nouvelle Carte",
+    "theme": "Thème",
     "list": {
         "cardName": "Nom",
         "cardAction": "Action"
     },
     "settings": {
+        "title": "Paramètres",
         "availableLanguages": "Langues disponibles",
         "apply": "Appliquer",
         "cancel": "Annuler"
     },
     "tips": {
-        "yearFormat": "Ajouter seulement une année. Exemple: 2014.",
-        "playerFormat": "Renseigner un chiffre, ou deux chiffres séparés par un tiret. Exemple:  1 (pouer 1 seul héros, 2-4 (si la légende est pour 2 à 4 héros), ..."
+        "yearFormat": "Ajouter seulement une année. Exemple : 2014.",
+        "playerFormat": "Renseigner un chiffre, ou deux chiffres séparés par un tiret. Exemple : 1 (pour 1 seul héros), 2-4 (si la légende est pour 2 à 4 héros), ..."
     },
     "howto": {
-        "warning": "Le créateur de Légendes est en <b>version BETA</b>, et mérite d'être testé longtemps et par un plus grand nombre.<br><b>Sauvegarder tôt et souvent.</b>"
+        "title": "Mode d'emploi",
+        "betaTitle": "Version Bêta",
+        "warning": "Le créateur de Légendes est en <b>version BETA</b>, et mérite d'être testé longtemps et par un plus grand nombre.<br><b>Sauvegarder tôt et souvent.</b>",
+        "availableMarkdowns": "Markdowns disponibles",
+        "colUse": "Usage",
+        "colMarkdown": "Markdown",
+        "colRendered": "Rendu",
+        "boldDesc": "Gras : pour mettre du texte en gras, ajoutez deux astérisques ou traits de soulignement avant et après un mot ou une phrase.",
+        "italicDesc": "Italique : mettez le texte en valeur avec un astérisque ou un trait de soulignement.",
+        "separatorDesc": "Séparateur",
+        "blockquoteDesc": "Citation",
+        "dicesDesc": "Dés",
+        "blackDicesDesc": "Dés noirs",
+        "playersDesc": "Joueurs",
+        "compositeExamples": "Quelques exemples combinés",
+        "diceChoices": "Choix de dés",
+        "getFalcon": "Obtenir le faucon",
+        "missions": "Missions",
+        "missionHeading": "Mission :",
+        "missionText": "Texte de mission",
+        "submitLegendTitle": "Comment proposer l'ajout de votre légende à l'application Légendes",
+        "submitLegendIntro": "Après avoir créé ou mis à jour une Légende, enregistrez-la au format JSON.",
+        "newLegendText": "Pour une nouvelle légende, créez une nouvelle issue dans",
+        "updateLegendText": "Pour une mise à jour de légende, créez une nouvelle issue dans",
+        "rememberLanguage": "N'oubliez pas d'indiquer la <b>Langue</b> de la légende dans la description, ainsi que les autres informations nécessaires.",
+        "attachJson": "Joignez ensuite le fichier JSON à l'issue, puis validez.",
+        "bugsTitle": "BUGS ?",
+        "bugsText": "Créer des issues :",
+        "boldExample": "Placez un **Gor** sur la case **39**",
+        "italicExample": "*Il était une fois en Andor*",
+        "diceChoiceExample": "> :D1: :D2: :D3: **faucon**\nObtenez le faucon",
+        "linkWord": "lien",
+        "linkLabel": "Lien :"
     },
+    "pdfPreview": {
+        "title": "Aperçu PDF",
+        "exportButton": "Exporter en PDF"
+    },
+    "confirmDeleteCard": "Voulez-vous vraiment supprimer cette carte ?",
+    "invalidJsonError": "Erreur lors du chargement du fichier : Not valid Json",
+    "loadFileError": "Erreur lors du chargement du fichier",
     "classicalTheme": "Classique",
     "frostTheme": "Froid Eternel",
     "cardName": "Nom de la Carte",
     "cardType": "Type de Carte",
     "type": {
+        "start": "Début du jeu (A1, en général)",
         "letter": "Lettre",
         "end": "Fin du jeu (N, en général)",
         "track": "Cartes de la Piste",
@@ -57,10 +99,12 @@
         "custom": "Autres"
     },
     "cardSubTitle": "Sous-Titre",
+    "cardSubTitlePlaceholder": "La carte est révélée lorsque",
     "cardText": "Texte de Carte",
     "cardSuccessText": "Texte de Succès",
     "cardFailText": "Texte d'Echec",
-    
+    "startCardSummary": "Cette Légende comprend {count} carte : {cards}. | Cette Légende comprend {count} cartes : {cards}.",
+
     "Facile": "Facile",
     "Moyenne": "Moyenne",
     "Difficile": "Difficile",
@@ -79,12 +123,12 @@
     "Le Dernier Espoir": "Le Dernier Espoir",
     "Froid Eternel": "Froid Eternel",
     "Boite Bonus": "Boite Bonus",
-    "Lég. oubliées : Heures sombres" : "Lég. oubliées : Heures sombres",
+    "Lég. oubliées : Heures sombres": "Lég. oubliées : Heures sombres",
     "Lég. oubliées : Esprits Ancestraux": "Lég. oubliées : Esprits Ancestraux",
     "Lég. de Gardétoile": "Lég. de Gardétoile",
     "Nouveaux Héros": "Nouveaux Héros",
     "Héros Sombres": "Héros Sombres",
     "Héros Magiques": "Héros Magiques",
 
-    "howTo": "HowTo"
+    "howTo": "Mode d'emploi"
 }
