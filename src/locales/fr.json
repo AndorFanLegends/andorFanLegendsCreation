@@ -61,7 +61,7 @@
     "cardText": "Texte de Carte",
     "cardSuccessText": "Texte de Succès",
     "cardFailText": "Texte d'Echec",
-    "startCardSummary": "Cette Légende comprend {count} carte : {cards}. | Cette Légende comprend {count} cartes : {cards}.",
+    "startCardSummary": "Cette Légende comprend {count} carte : {cards} | Cette Légende comprend {count} cartes : {cards}",
     
     "Facile": "Facile",
     "Moyenne": "Moyenne",

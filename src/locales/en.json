@@ -61,7 +61,7 @@
     "cardText": "Card Text",
     "cardSuccessText": "Success Text",
     "cardFailText": "Fail Text",
-    "startCardSummary": "This Legend includes {count} card: {cards}. | This Legend includes {count} cards: {cards}.",
+    "startCardSummary": "This Legend consists of {count} card: {cards} | This Legend consists of {count} cards: {cards}",
     
     "Facile": "Easy",
     "Moyenne": "Medium",

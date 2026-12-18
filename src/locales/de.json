@@ -61,7 +61,7 @@
     "cardText": "Text der Karte",
     "cardSuccessText": "Erfolg Text",
     "cardFailText": "Fail Text",
-    "startCardSummary": "Diese Legende enthält {count} Karte: {cards}. | Diese Legende enthält {count} Karten: {cards}.",
+    "startCardSummary": "Diese Legende besteht aus {count} Karte: {cards} | Diese Legende besteht aus {count} Karten: {cards}",
 
     "Facile": "Leicht",
     "Moyenne": "Mittel",
