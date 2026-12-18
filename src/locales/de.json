@@ -50,6 +50,7 @@
     "cardName": "Name der Karte",
     "cardType": "Typ der Karte",
     "type": {
+        "start": "Spielbeginn (normalerweise A1)",
         "letter": "Brief",
         "end": "Ende des Spiels (normalerweise N)",
         "track": "Karte verfolgen",
@@ -60,7 +61,8 @@
     "cardText": "Text der Karte",
     "cardSuccessText": "Erfolg Text",
     "cardFailText": "Fail Text",
-    
+    "startCardSummary": "Diese Legende besteht aus {count} Karte: {cards} | Diese Legende besteht aus {count} Karten: {cards}",
+
     "Facile": "Leicht",
     "Moyenne": "Mittel",
     "Difficile": "Schwer",
