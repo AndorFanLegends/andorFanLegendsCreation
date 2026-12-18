@@ -2,7 +2,7 @@
     "blankNew": "Neue Legende",
     "sampleLegend": "Beispiel Legende",
     "loadLegend": "Laden",
-    "saveLegend":  "Speichern",
+    "saveLegend": "Speichern",
     "exportPdfFile": "Nach Pdf exportieren",
     "foldingCard": "Faltkarte",
     "duplexPrinting": "Duplex Druck",
@@ -29,27 +29,69 @@
     "legendDownloadUrl": "Legende download url",
     "legendAdditionnalPdf": "Zusätzliche PDF-Inhalte",
     "newCard": "Neue Karte",
+    "theme": "Thema",
     "list": {
         "cardName": "Name",
         "cardAction": "Aktion"
     },
     "settings": {
+        "title": "Einstellungen",
         "availableLanguages": "Verfügbare Sprachen",
-        "apply": "Bewerbung",
-        "cancel": "Cancel"
+        "apply": "Übernehmen",
+        "cancel": "Abbrechen"
     },
     "tips": {
-        "yearFormat": "Add just one year. Ex : 2014.",
-        "playerFormat": "1 (if for solo Hero); 2-4 (if legend for 2 to 4 Heros)"
+        "yearFormat": "Gib nur ein Jahr an. Z. B.: 2014.",
+        "playerFormat": "1 (für einen einzelnen Helden); 2-4 (für eine Legende mit 2 bis 4 Helden)"
     },
     "howto": {
-        "warning": "Der Legendenschöpfer befindet sich in der <b>Betaversion</b> und verdient es, lange und von mehr Menschen getestet zu werden.<br><b>Früh und oft speichern.</b>"
+        "title": "Anleitung",
+        "betaTitle": "Betaversion",
+        "warning": "Der Legendenschöpfer befindet sich in der <b>Betaversion</b> und verdient es, lange und von mehr Menschen getestet zu werden.<br><b>Früh und oft speichern.</b>",
+        "availableMarkdowns": "Verfügbare Markdown-Formatierungen",
+        "colUse": "Verwendung",
+        "colMarkdown": "Markdown",
+        "colRendered": "Darstellung",
+        "boldDesc": "Fett: Setze zwei Sternchen oder Unterstriche vor und nach ein Wort oder eine Wortgruppe.",
+        "italicDesc": "Kursiv: Hebe Text mit einzelnen Sternchen oder Unterstrichen hervor.",
+        "separatorDesc": "Trennlinie",
+        "blockquoteDesc": "Zitatblock",
+        "dicesDesc": "Würfel",
+        "blackDicesDesc": "Schwarze Würfel",
+        "playersDesc": "Spieler",
+        "compositeExamples": "Kombinierte Beispiele",
+        "diceChoices": "Würfelauswahl",
+        "getFalcon": "Den Falken erhalten",
+        "missions": "Aufgaben",
+        "missionHeading": "Aufgabe:",
+        "missionText": "Text für die Aufgabe",
+        "submitLegendTitle": "Wie du deine Legende für die Legenden-App vorschlagen kannst",
+        "submitLegendIntro": "Nachdem du eine Legende erstellt oder aktualisiert hast, speichere sie im JSON-Format.",
+        "newLegendText": "Für eine neue Legende erstelle ein neues Issue in",
+        "updateLegendText": "Für eine aktualisierte Legende erstelle ein neues Issue in",
+        "rememberLanguage": "Vergiss nicht, die <b>Sprache</b> der Legende in der Beschreibung sowie weitere nötige Angaben einzutragen.",
+        "attachJson": "Hänge anschließend die JSON-Datei an das Issue an und sende es ab.",
+        "bugsTitle": "FEHLER?",
+        "bugsText": "Issues erstellen:",
+        "boldExample": "Stelle einen **Gor** auf Feld **39**",
+        "italicExample": "*Es war einmal in Andor*",
+        "diceChoiceExample": "> :D1: :D2: :D3: **Falke**\nErhalte den Falken",
+        "linkWord": "Link",
+        "linkLabel": "Link:"
     },
+    "pdfPreview": {
+        "title": "PDF-Vorschau",
+        "exportButton": "Als PDF exportieren"
+    },
+    "confirmDeleteCard": "Möchtest du diese Karte wirklich löschen?",
+    "invalidJsonError": "Fehler beim Laden der Datei: Kein gültiges JSON",
+    "loadFileError": "Fehler beim Laden der Datei",
     "classicalTheme": "klassisches",
     "frostTheme": "Ewige Kälte",
     "cardName": "Name der Karte",
     "cardType": "Typ der Karte",
     "type": {
+        "start": "Spielbeginn (normalerweise A1)",
         "letter": "Brief",
         "end": "Ende des Spiels (normalerweise N)",
         "track": "Karte verfolgen",
@@ -57,10 +99,12 @@
         "custom": "Andere"
     },
     "cardSubTitle": "Untertitel",
+    "cardSubTitlePlaceholder": "Die Karte wird aufgedeckt, wenn",
     "cardText": "Text der Karte",
     "cardSuccessText": "Erfolg Text",
-    "cardFailText": "Fail Text",
-    
+    "cardFailText": "Misserfolg Text",
+    "startCardSummary": "Diese Legende enthält {count} Karte: {cards}. | Diese Legende enthält {count} Karten: {cards}.",
+
     "Facile": "Leicht",
     "Moyenne": "Mittel",
     "Difficile": "Schwer",
@@ -79,12 +123,12 @@
     "Le Dernier Espoir": "Die letzte Hoffnung",
     "Froid Eternel": "Die ewige Kälte",
     "Boite Bonus": "Die Bonus-Box",
-    "Lég. oubliées : Heures sombres" : "Düstere Zeiten",
+    "Lég. oubliées : Heures sombres": "Düstere Zeiten",
     "Lég. oubliées : Esprits Ancestraux": "Alte Geister",
     "Lég. de Gardétoile": "Der Sternenschild",
     "Nouveaux Héros": "Neue Helden",
     "Héros Sombres": "Dunkle Helden",
     "Héros Magiques": "Magische Helden",
 
-    "howTo": "HowTo"
+    "howTo": "Anleitung"
 }
